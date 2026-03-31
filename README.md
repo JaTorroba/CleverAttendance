@@ -1,6 +1,6 @@
 <div align="center">
 
-# Clever Attendance OS
+# Clever Attendance
 
 ### Autonomous Multi-Agent Customer Support System
 
@@ -12,7 +12,7 @@
 
 <br />
 
-**Hermes OS** is a production-style, multi-agent AI system that autonomously resolves customer support tickets using a 6-agent pipeline powered by Microsoft Semantic Kernel and Azure OpenAI. It features multi-tenant configuration, a real-time React dashboard for human agents, and a fully containerized 4-service architecture.
+**Clever Attendance** is a production-style, multi-agent AI system that autonomously resolves customer support tickets using a 6-agent pipeline powered by Microsoft Semantic Kernel and Azure OpenAI. It features multi-tenant configuration, a real-time React dashboard for human agents, and a fully containerized 4-service architecture.
 
 <br />
 
@@ -139,8 +139,8 @@ The pipeline processes each customer message through a chain of specialized agen
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/hermes-os.git
-cd hermes-os
+git clone https://github.com/JaTorroba/CleverAttendance.git
+cd CleverAttendance
 ```
 
 ### 2. Configure environment variables
@@ -151,7 +151,7 @@ Create a `.env` file in the project root:
 AZURE_OPENAI_ENDPOINT=https://<your-resource>.openai.azure.com/
 AZURE_OPENAI_API_KEY=<your-api-key>
 AZURE_OPENAI_API_VERSION=2024-02-15-preview
-AZURE_OPENAI_DEPLOYMENT_NAME=gpt-4o-mini
+AZURE_OPENAI_DEPLOYMENT_NAME=<your-model-name><e.g.: gpt-4o-mini>
 ```
 
 ### 3. Start all services
@@ -186,7 +186,7 @@ Open [http://localhost:8090/_/](http://localhost:8090/_/) and create the `mensaj
 
 ## Multi-Tenant Configuration
 
-Hermes OS supports multiple companies from a single deployment. Each tenant is defined by a JSON config file in the `config/` directory that specifies:
+CleverAttendance supports multiple companies from a single deployment. Each tenant is defined by a JSON config file in the `config/` directory that specifies:
 
 - **Available actions** (e.g., check order status, cancel subscription, schedule appointment)
 - **Business policies** (e.g., refund rules, escalation triggers)
